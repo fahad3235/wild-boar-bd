@@ -1,0 +1,5 @@
+# Test results — wild-boar-bd (factory run #683, 2026-12-19)
+
+- Unit: `node tests/run-tests.js` — **54/54 passed** (facts/compare/places/quiz shape and bilingual coverage, density 15.75/47,515/42,326–52,704 and goran/baen figures, 89% prey biomass, separate Forest Department 45,110/28,000 estimate, threats carry fixes, search EN/BN/scientific, ID ranking for boar/piglet/domestic/rooting/wallow/tracks, density estimator 100 km² → 1,575 (range 1,403–1,747) and invalid areas, date + sighting count 1–100 + import validation, Bengali digits).
+- Smoke: `node tests/smoke.mjs` — **36/36 passed** (18 @1280px + 18 @390px, headless Chromium via raw CDP, `file://`): title, 6 tabs, 7 fact cards with 15.75 and 45,110, no horizontal overflow, 6 lookalike/sign cards, wallow search = 1, 9 places, goran search = 1, ID helper ranks wild boar first, estimator 100 km² = 1575 (low 1403), estimator invalid area rejected, empty-place sighting rejected, sighting added, 32 quiz options, quiz 8/8, বাংলা toggle, 0 page errors, 0 http(s) network requests.
+- Repairs: none needed.
